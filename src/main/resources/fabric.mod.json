@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "donutgamble",
+  "version": "1.0.0",
+  "name": "Donut Gamble",
+  "description": "Client-side DonutSMP earnings pill, auctions and donation nukes.",
+  "authors": ["BOB"],
+  "environment": "client",
+  "entrypoints": { "client": ["bob.donutgamble.DonutGamble"] },
+  "depends": { "fabricloader": ">=0.19.1", "minecraft": "~26.2", "fabric-api": "*", "java": ">=25" }
+}
