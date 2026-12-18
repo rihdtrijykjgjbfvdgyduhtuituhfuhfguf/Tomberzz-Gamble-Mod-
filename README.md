@@ -1,4 +1,4 @@
-name: Tomberzz's Gamble Mod
+name: Build mod
 on: [push, workflow_dispatch]
 jobs:
   build:
