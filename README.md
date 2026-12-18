@@ -1,4 +1,4 @@
-name: Build JAR
+name: Tomberzz's Gamble Mod
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -12,4 +12,3 @@ jobs:
       - run: gradle build --stacktrace
       - uses: actions/upload-artifact@v4
         with: { name: donutgamble-jar, path: build/libs/*.jar }
-        
