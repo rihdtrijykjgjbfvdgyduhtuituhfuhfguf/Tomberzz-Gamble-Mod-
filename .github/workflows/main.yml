@@ -7,6 +7,18 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '25' }
+      - name: Add Minecraft library repository
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cat > ~/.gradle/init.d/repos.gradle << 'EOT'
+          allprojects {
+            repositories {
+              maven { url = 'https://libraries.minecraft.net/' }
+              maven { url = 'https://maven.fabricmc.net/' }
+              mavenCentral()
+            }
+          }
+          EOT
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '9.3.1' }
       - run: gradle build --stacktrace
