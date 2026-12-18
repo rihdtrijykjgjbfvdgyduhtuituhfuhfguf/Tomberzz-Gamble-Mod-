@@ -1,8 +1,15 @@
-# Donut Gamble (Fabric 26.2, client only)
-
-Client-side DonutSMP mod by BOB: earnings pill, auction module, donation nukes.
-
-- Menu: Right Shift or `/dg`. Pill: press `P`.
-- Commands: `/dg`, `/dg testpay <name> <amount>`, `/dg resetday`, `/dg debug`.
-- Build: push to GitHub, the Actions tab builds `donutgamble-jar`. Or run `gradle build` with JDK 25.
-- Config: `config/donutgamble.json` (the chat and sidebar regexes are editable there).
+name: Build JAR
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '25' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '9.3.1' }
+      - run: gradle build --stacktrace
+      - uses: actions/upload-artifact@v4
+        with: { name: donutgamble-jar, path: build/libs/*.jar }
+        
