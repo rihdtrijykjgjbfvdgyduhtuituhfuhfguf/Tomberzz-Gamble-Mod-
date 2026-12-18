@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpay",
+  "version": "1.0.0",
+  "name": "Ehxy's DonutSMP Mod",
+  "description": "Colors payment messages, shows a flashy popup for big payments (5B+) and tracks your Profit of the day. Made for DonutSMP.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.donutpay.DonutPayClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/donutpay/icon.png",
+  "mixins": [
+    "donutpay.mixins.json"
+  ]
+}
