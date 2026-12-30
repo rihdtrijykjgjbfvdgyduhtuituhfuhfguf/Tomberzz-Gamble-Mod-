@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "tomberzzgamble",
+  "version": "${version}",
+  "name": "Tomberzz's Gamble Mod",
+  "description": "Client-side DonutSMP earnings pill, animated auctions with anti-snipe, and donation nuke effects.",
+  "authors": ["Tomberzz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.tomberzz.gamble.TomberzzGamble"] },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
